@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Support — Culture Stack</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #faf9f5; --surface: #fff; --text: #1a1a18; --soft: #55534d;
+    --mute: #85827a; --rule: #e3e0d6; --accent: #a8811a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121211; --surface: #1b1b19; --text: #f0eee7; --soft: #b5b1a6;
+      --mute: #86837a; --rule: #2e2d29; --accent: #e8c84a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 20px 96px;
+    background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { padding: 56px 0 28px; border-bottom: 1px solid var(--rule); margin-bottom: 36px; }
+  .eyebrow {
+    font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--mute); margin: 0 0 14px;
+  }
+  h1 { font-size: 2.1rem; line-height: 1.15; margin: 0 0 10px; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.18rem; margin: 40px 0 12px; letter-spacing: -.01em;
+    padding-top: 20px; border-top: 1px solid var(--rule);
+  }
+  h3 { font-size: 1rem; margin: 26px 0 8px; }
+  p, li { color: var(--soft); }
+  li { margin-bottom: 8px; }
+  strong { color: var(--text); font-weight: 600; }
+  a { color: var(--accent); }
+  .updated { color: var(--mute); font-size: .875rem; margin: 0; }
+  .callout {
+    background: var(--surface); border: 1px solid var(--rule);
+    border-radius: 12px; padding: 20px 24px; margin: 20px 0;
+  }
+  .callout h3 { margin-top: 0; }
+  footer {
+    margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--rule);
+    color: var(--mute); font-size: .875rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Culture Stack</p>
+  <h1>Support</h1>
+  <p class="updated">Persue Apps LLC · Updated 22 December 2026</p>
+</header>
+
+<div class="callout">
+  <h3>How can we help?</h3>
+  <p>Email <a href="mailto:ncorse@icloud.com?subject=Culture%20Stack%20support">ncorse@icloud.com</a>
+    with the device, operating system, app version and what happened. For bugs, tell us what
+    you tapped just before the problem. Please leave out passwords, verification codes,
+    payment details and anything private in screenshots.</p>
+  <p><a href="./delete-account.html">Delete your Culture Stack account and data</a></p>
+</div>
+
+<h2>Where is my library?</h2>
+<p>
+  On iOS and macOS, check that you use the same Apple Account and have iCloud enabled for Culture Stack.
+  On Android, use the same Firebase sign-in you used when you saved the library. If you used Sign in with
+  Apple, choose it again, especially if you used Hide My Email. Check your connection and let sync finish.
+  A private iCloud library does not appear in Cloud Firestore just because you sign in with Apple.
+</p>
+<p>
+  Before resetting a device or removing the app, save an export where available.
+  On Android, use You → Settings → Import or restore to bring in a compatible backup.
+</p>
+
+<h2>How do I restore or cancel Pro?</h2>
+<p>
+  Use <strong>Restore Purchases</strong> on the Pro screen while signed into the store account that
+  made the purchase. Pro purchases do not move between Apple and Google. Lifetime is a single payment.
+  Manage a monthly plan through <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a>
+  or <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.
+  Deleting the app or account does not stop renewal.
+</p>
+
+<h2>Can I add a friend without the camera?</h2>
+<p>Yes. Enter their friend code instead. To scan a QR code, allow camera access for Culture Stack in device settings.</p>
+
+<h2>Report abuse or a privacy concern</h2>
+<p>
+  Use the report or block controls in the app, or email
+  <a href="mailto:ncorse@icloud.com?subject=Report">ncorse@icloud.com</a> with the subject “Report”.
+  Include enough information to find the relevant post or profile. For personal data questions, see
+  our <a href="./privacy.html">Privacy Policy</a>.
+</p>
+
+<footer>
+  <p>Persue Apps LLC · <a href="mailto:ncorse@icloud.com">ncorse@icloud.com</a><br>
+    <a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Use</a> · <a href="./delete-account.html">Delete account</a> · <a href="./">Home</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>

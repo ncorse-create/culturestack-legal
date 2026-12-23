@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Delete your account and data — Culture Stack</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #faf9f5; --surface: #fff; --text: #1a1a18; --soft: #55534d;
+    --mute: #85827a; --rule: #e3e0d6; --accent: #a8811a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121211; --surface: #1b1b19; --text: #f0eee7; --soft: #b5b1a6;
+      --mute: #86837a; --rule: #2e2d29; --accent: #e8c84a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 20px 96px;
+    background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { padding: 56px 0 28px; border-bottom: 1px solid var(--rule); margin-bottom: 36px; }
+  .eyebrow {
+    font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--mute); margin: 0 0 14px;
+  }
+  h1 { font-size: 2.1rem; line-height: 1.15; margin: 0 0 10px; letter-spacing: -.02em; }
+  h2 {
+    font-size: 1.18rem; margin: 40px 0 12px; letter-spacing: -.01em;
+    padding-top: 20px; border-top: 1px solid var(--rule);
+  }
+  h3 { font-size: 1rem; margin: 26px 0 8px; }
+  p, li { color: var(--soft); }
+  li { margin-bottom: 8px; }
+  strong { color: var(--text); font-weight: 600; }
+  a { color: var(--accent); }
+  .updated { color: var(--mute); font-size: .875rem; margin: 0; }
+  .callout {
+    background: var(--surface); border: 1px solid var(--rule);
+    border-radius: 12px; padding: 20px 24px; margin: 20px 0;
+  }
+  .callout h3 { margin-top: 0; }
+  footer {
+    margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--rule);
+    color: var(--mute); font-size: .875rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Culture Stack</p>
+  <h1>Delete your account and data</h1>
+  <p class="updated">Persue Apps LLC · Updated 22 December 2026</p>
+</header>
+
+<p>
+  You can ask Persue Apps LLC to delete your Culture Stack account and its associated data even
+  if you no longer have the app. Deletion is permanent. Save a copy of anything you need first.
+</p>
+<div class="callout">
+  <h3>Request deletion by email</h3>
+  <p><strong><a href="mailto:ncorse@icloud.com?subject=Delete%20my%20Culture%20Stack%20account&amp;body=Please%20delete%20my%20Culture%20Stack%20account%20and%20associated%20data.">Email a deletion request to ncorse@icloud.com</a></strong></p>
+  <p>Use the subject “Delete my Culture Stack account”. Say that you want the account and
+    associated data deleted. Tell us whether you used Apple or Google and include your friend
+    code or sign-in email if known. If you used Apple’s Hide My Email, a relay address can help.
+    Never send passwords or verification codes.</p>
+  <p>We may ask for information to confirm ownership before deleting data. We respond within
+    30 days and will tell you when deletion is complete or explain any remaining steps. You do
+    not need to reinstall the app to use this option.</p>
+</div>
+
+<h2>Delete in the app</h2>
+<ol>
+  <li>Connect to the internet and sign in to the Culture Stack account you want to remove.</li>
+  <li><strong>Android</strong> — open <strong>You</strong>, scroll down and tap <strong>Delete account</strong>.
+    <br><strong>iOS or macOS</strong> — open <strong>You → Account → Delete Account</strong>.</li>
+  <li>Choose <strong>Delete</strong>. Confirm your identity with the sign-in provider if asked.
+    If the app reports an error or you cannot sign in, use the email option above.</li>
+</ol>
+<p>
+  You do not have to delete your Apple or Google account. Signing out or uninstalling the app
+  alone leaves the Culture Stack account in place.
+</p>
+
+<h2>What gets deleted?</h2>
+<p>
+  Account deletion removes your Culture Stack login, social profile, friend code, published
+  activities, shared lists, presence and follow relationships. It also removes pending requests,
+  device registrations associated with the account, circle memberships and personal circle progress
+  where the app has access.
+</p>
+<p>
+  Android also deletes the signed-in account’s private Firestore library and its local library on
+  that device. This includes your tracked titles, ratings, notes, lists, collection and progress.
+  If you used Android and delete through the Apple app, <strong>request removal of the Firestore
+  library by email</strong> so we can check for and remove any remaining records. The Apple
+  app’s deletion flow handles the social account separately from your private library.
+</p>
+
+<h2>What may remain, and for how long?</h2>
+<ul>
+  <li><strong>Device and iCloud copies.</strong> Guest libraries, other devices’ local copies,
+    exported files and your private iCloud library remain until you remove them. Remove local
+    app data in device settings, delete exported files where you saved them, and manage
+    Culture Stack storage in iCloud settings. We cannot erase your private iCloud data for you.</li>
+  <li><strong>Shared conversations.</strong> Comments on other people’s posts, circle messages
+    and votes can remain for the life of the post or circle. Identify the post or circle in
+    your request so we can locate remaining contributions and remove personal data.
+    Copies independently saved by others are outside our control.</li>
+  <li><strong>Service records.</strong> Firebase Authentication keeps logged IP addresses for
+    a few weeks. Google says other authentication data is removed from live and backup systems
+    within 180 days after deletion starts. See
+    <a href="https://firebase.google.com/support/privacy">Firebase’s retention information</a>.
+    Residual copies of deleted cloud data may remain until the provider’s backup cycle expires.</li>
+  <li><strong>Safety and legal records.</strong> We may retain limited reports, correspondence
+    or evidence while resolving a request, abuse report or dispute, or for the period required by law.
+    Store receipts and billing records are held by Apple or Google under their own retention policies.</li>
+</ul>
+
+<h2>Cancel subscriptions separately</h2>
+<p>
+  Account deletion does not cancel a monthly subscription. Use
+  <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a> or
+  <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.
+  Lifetime has no recurring charge.
+</p>
+
+<footer>
+  <p>Persue Apps LLC · <a href="mailto:ncorse@icloud.com">ncorse@icloud.com</a><br>
+    <a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Use</a> · <a href="./support.html">Support</a> · <a href="./">Home</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>

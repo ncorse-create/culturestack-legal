@@ -69,17 +69,17 @@
 <header>
   <p class="eyebrow">Culture Stack</p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective 28 July 2026</p>
+  <p class="updated">Effective 22 December 2026</p>
 </header>
 
 <div class="summary">
   <h2>The short version</h2>
   <ul>
-    <li><strong>Your library lives in your own iCloud account.</strong> We cannot see it.</li>
-    <li><strong>The social features are optional.</strong> Nothing is shared until you choose to sign in and follow someone.</li>
-    <li><strong>No analytics, no advertising, no trackers.</strong> There is no third-party tracking SDK in this app.</li>
-    <li><strong>We do not sell your data.</strong> Not to anyone, for any purpose.</li>
-    <li><strong>You can delete everything from inside the app</strong>, and it is actually deleted.</li>
+    <li>You can keep a library without a Culture Stack account.</li>
+    <li>Apple devices can sync through iCloud. On Android, signing in syncs your private library through Google Firebase.</li>
+    <li>Social features are optional. A private library and a shelf you share with followers are separate.</li>
+    <li>We do not sell your data or use it to target advertising.</li>
+    <li>You can <a href="./delete-account.html">delete your account and data</a> in the app or by email.</li>
   </ul>
 </div>
 
@@ -90,57 +90,59 @@
   <a href="mailto:ncorse@icloud.com">ncorse@icloud.com</a>. A real person reads it.
 </p>
 
-<h2>2. Your library stays on your devices</h2>
+<h2>2. Your library and sync</h2>
 <p>
-  Everything you track — albums, games, books, films, shows, your ratings, notes, lists and
-  collection — is stored on your device and, if you have iCloud enabled, synced through
-  <strong>Apple's CloudKit private database</strong> under your own Apple Account.
+  This policy covers Culture Stack on iOS and macOS through the App Store and on Android through Google Play.
+  Your library includes the titles you track, your queue, ratings, notes, lists, collection, artwork references
+  and progress. We store a copy on your device so you can use the app offline.
 </p>
 <p>
-  That is your private iCloud storage. We have no access to it, no ability to read it, and no
-  server that receives it. If you turn iCloud off, your library simply stays local to the device.
-  Apple's handling of iCloud data is governed by
-  <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.
+  <strong>Apple devices.</strong> With iCloud enabled, the Apple app syncs your library through
+  Apple's CloudKit private database under your Apple Account. We cannot read your private iCloud library.
+  See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.
 </p>
-
-<h2>3. The social features are opt-in</h2>
 <p>
-  Culture Stack has an optional social layer — a friend feed, reactions, comments, circles and
-  profiles. <strong>None of it runs until you sign in.</strong> If you never sign in, no account is
-  created and nothing about you leaves your device except the metadata lookups described in
-  section 4.
-</p>
-
-<h3>Signing in</h3>
-<p>
-  We use <strong>Sign in with Apple</strong>. Apple gives us an anonymous user identifier. If you
-  choose Apple's "Hide My Email" option, we never see your real email address. We do not request
-  your Apple Account password and never receive it.
+  <strong>Android.</strong> Guest entries stay on your device. When you sign in, the app attaches
+  them to your account and syncs your library, including private notes, in Google Cloud Firestore.
+  We use your Firebase user ID to keep it separate from everyone else's. Only your signed-in account
+  can read or write that library through the app. It is used to sync and restore your data across
+  devices that support this sync. Signing out hides the account's library and can leave a local copy.
+  Signing in with Apple on Android does not import anything from iCloud.
 </p>
 
+<h2>3. Signing in and sharing</h2>
+<p>
+  You can use the library without signing in. A Culture Stack account is needed for social features.
+  We use Firebase Authentication with Sign in with Apple and, on Android, Google Sign-In.
+  Firebase receives a provider identifier and may receive your name, email address or Apple relay
+  address, and profile information. It uses connection details such as IP address and device or
+  browser information to protect sign-in. We never receive your Apple or Google password.
+</p>
 <h3>What is stored when you use the social features</h3>
 <p>
-  This data is stored in <strong>Google Firebase (Cloud Firestore)</strong>, which acts as our data
-  processor. It is the only backend service that receives personal data from this app.
+  We use Google Cloud Firestore for social data. Other signed-in users can access profiles and
+  published activity, including posts that appear in a follower feed. Please share only what you
+  are comfortable making visible to this audience.
 </p>
+
 <div class="scroll">
 <table>
   <tr><th>What</th><th>Why</th><th>Who can see it</th></tr>
   <tr>
     <td>Your display name, friend code, and profile photo if you add one</td>
     <td>So friends can find and recognise you</td>
-    <td>Anyone you share your friend code with; people who follow you</td>
+    <td>Signed-in users</td>
   </tr>
   <tr>
     <td>Activity you publish — items you mark finished, rate or review, including the title,
         creator, cover image address and your score</td>
     <td>To build the friend feed</td>
-    <td>People who follow you</td>
+    <td>Signed-in users</td>
   </tr>
   <tr>
     <td>"Listening now" presence, while you have it enabled</td>
     <td>To show friends what you are playing right now</td>
-    <td>People who follow you</td>
+    <td>Signed-in users</td>
   </tr>
   <tr>
     <td>Reactions and comments you leave</td>
@@ -152,92 +154,88 @@
     <td>To assemble your feed</td>
     <td>You and the other person</td>
   </tr>
+  <tr>
+    <td>Circle membership, progress, messages and votes</td>
+    <td>So you can follow a title together</td>
+    <td>Circle members. Anyone with the invite code can join until the circle is full.</td>
+  </tr>
+  <tr>
+    <td>Shelf entries, reviews and ratings you publish to a follower library</td>
+    <td>To share your finished titles</td>
+    <td>Approved followers while sharing is on</td>
+  </tr>
+  <tr>
+    <td>A list published by link</td>
+    <td>To let you share a copy outside the app</td>
+    <td>Anyone with the link</td>
+  </tr>
 </table>
 </div>
 <p>
-  Your <em>whole library is never uploaded</em>. Only the specific items you publish an activity
-  for are sent. Private notes, unrated items and anything still sitting in your queue stay on your
-  device.
+We also store requests, invitations, blocks and reports so you can manage interactions and we can
+  review abuse. Reports go to the people who handle moderation. If you contact us, we use your
+  email address and what you send to respond and, when needed, confirm account ownership.
 </p>
 
 <h2>4. Looking up cover art and details</h2>
 <p>
-  When you add something or ask the app to fill in missing details, Culture Stack sends the
-  <strong>title or search term</strong> — and nothing about you — to whichever of these public
-  catalogues is relevant:
+When you search, load artwork or ask for extra details, the app sends the search term,
+  title or catalogue identifier to the relevant service. The provider can see your IP address
+  and ordinary request information. These lookups can happen even if you use the app as a guest.
 </p>
 <ul>
   <li>Apple iTunes Search, MusicBrainz and Cover Art Archive — music</li>
-  <li>RAWG (rawg.io) — games</li>
-  <li>Open Library — books</li>
+  <li>RAWG (rawg.io) and, on Android, IGDB via a Firebase function — games</li>
+  <li>Open Library and the Internet Archive — books</li>
   <li>TMDB — films</li>
   <li>TVmaze and TheTVDB — television</li>
+  <li>Wikipedia and Wikidata — background information and links</li>
 </ul>
-<p>
-  These requests carry no account identifier, no device identifier and no advertising ID. Each
-  service will, like any web server, see the network request and your IP address, and each has its
-  own privacy policy. We do not send them anything else about you.
-</p>
+<p>We do not include your private notes or your entire library in these requests.</p>
 
 <h2>5. Device permissions</h2>
 <ul>
-  <li>
-    <strong>Apple Music</strong> — only if you grant it. Used to search the catalogue and play music
-    in the app. Your Apple Music activity is handled by Apple under Apple's policy; we do not
-    receive or store your listening history.
-  </li>
-  <li>
-    <strong>Camera</strong> — only used to scan a friend's QR code. Frames are processed on device
-    to read the code and are never saved, uploaded or sent anywhere.
-  </li>
-  <li>
-    <strong>Photos</strong> — only the single image you pick as a profile photo. Nothing else in
-    your library is read.
-  </li>
-  <li>
-    <strong>Notifications</strong> — reminders you schedule. These are generated on your device.
-  </li>
+  <li><strong>Camera.</strong> With your permission, the app scans friend QR codes. On Android,
+    ML Kit reads the frames on the device. We do not save or upload the camera frames.</li>
+  <li><strong>Photos and files.</strong> We use the profile image you choose where supported,
+    and the files you select for import or export. A profile image you publish is visible with your profile.</li>
+  <li><strong>Notifications.</strong> With permission, the app can show local reminders.
+    Apple push notifications can also use a device token and notification preferences for social updates.</li>
+  <li><strong>Apple Music.</strong> If you allow access, the Apple app can search and play music.
+    Apple handles your Apple Music activity under its own policy.</li>
+  <li><strong>Internet.</strong> Android uses the network for catalogue lookups, sign-in,
+    sync, social features and purchases.</li>
 </ul>
+<p>You can change optional permissions in your device settings.</p>
 
 <h2>6. What we deliberately do not do</h2>
 <ul>
-  <li>No analytics or telemetry SDK. We do not measure your taps, sessions or screens.</li>
-  <li>No advertising, ad networks or ad identifiers.</li>
-  <li>No cross-app or cross-site tracking. Nothing here feeds an advertising profile.</li>
-  <li>No selling, renting or trading of personal data — there is no circumstance in which we do this.</li>
-  <li>No third-party SDK that profiles you. Firebase is used solely as a database for the social features.</li>
+  <li>We do not run ads or track you across apps or websites.</li>
+  <li>We do not sell, rent or trade personal data.</li>
 </ul>
+<p>
+  We use service providers to run these features. Their software can process technical details,
+  such as installation identifiers, device information and diagnostics, to operate, secure and
+  improve their services. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>
+  and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
+</p>
 
 <h2>7. Purchases</h2>
 <p>
-  Culture Stack Pro is sold through Apple's In-App Purchase. <strong>Apple processes the
-  payment.</strong> We never see or store your card number, billing address or Apple Account
-  credentials. We receive only a signed receipt confirming that a valid purchase exists, which is
-  what unlocks Pro features on your devices.
+  Apple In-App Purchase or Google Play Billing handles payment for monthly Pro subscriptions
+  and one-time Lifetime purchases. The app uses purchase identifiers, receipts or tokens and
+  purchase status to unlock or restore access. We do not receive your full card details.
+  See the <a href="./terms.html">Terms of Use</a> for cancellation and refund information.
 </p>
 
 <h2>8. Keeping and deleting your data</h2>
 <p>
-  Social data stays until you remove it. You are in control of all of it:
-</p>
-<ul>
-  <li><strong>Delete a post, comment or reaction</strong> — removed immediately.</li>
-  <li>
-    <strong>Delete your account</strong> — in the app, under your profile. This deletes your profile,
-    friend code, published activities, presence and follow relationships, and signs you out. It is
-    not recoverable.
-  </li>
-  <li>
-    <strong>Your library is separate.</strong> Deleting your social account does not touch it; it is
-    in your iCloud. Deleting the app removes the local copy.
-  </li>
-  <li>
-    <strong>Export</strong> — you can export your library from within the app at any time.
-  </li>
-</ul>
-<p>
-  Copies may persist briefly in routine encrypted backups after deletion, and are overwritten on
-  the normal backup cycle.
+  We keep your account and synced content while you use the service, until you remove it or
+  request deletion. You can delete your account in the app or email
+  <a href="mailto:ncorse@icloud.com?subject=Delete%20my%20Culture%20Stack%20account">ncorse@icloud.com</a>.
+  See <a href="./delete-account.html">Delete your account and data</a> for the steps,
+  what is deleted, and how long copies, shared content and records may remain.
+  Deleting the app alone does not delete an account or cancel a subscription.
 </p>
 
 <h2>9. Your rights</h2>
@@ -262,17 +260,16 @@
 
 <h2>11. International transfers</h2>
 <p>
-  Our processors — Apple and Google — operate globally, so if you use the social features your data
-  may be processed in the United States. Both operate under standard contractual clauses and
-  equivalent safeguards for transfers out of the UK and EEA.
+Apple and Google operate globally. Your data may be processed in the United States or
+  other countries where they provide services. Their privacy notices describe their
+  international transfers and safeguards.
 </p>
 
 <h2>12. Security</h2>
 <p>
-  Traffic is encrypted in transit. Social data is protected by server-side rules that scope each
-  record to its owner — you can only write your own profile, your own activities and your own
-  reactions. Your library is protected by Apple's iCloud encryption. No system is perfect, and we
-  will not claim otherwise; if a breach ever affects your data we will tell you.
+  We use encrypted connections and server-side access rules to protect private account data.
+  Access to social content depends on how it is shared, as described above. If you suspect
+  someone has accessed your account, please contact us.
 </p>
 
 <h2>13. Changes</h2>
@@ -282,9 +279,8 @@
 </p>
 
 <footer>
-  <p>
-    Persue Apps LLC · <a href="mailto:ncorse@icloud.com">ncorse@icloud.com</a><br>
-    <a href="./terms.html">Terms of Use</a> · <a href="./">Home</a>
+  <p>Persue Apps LLC · <a href="mailto:ncorse@icloud.com">ncorse@icloud.com</a><br>
+    <a href="./terms.html">Terms of Use</a> · <a href="./support.html">Support</a> · <a href="./delete-account.html">Delete account</a> · <a href="./">Home</a>
   </p>
 </footer>
 

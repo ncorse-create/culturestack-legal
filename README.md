@@ -1,10 +1,8 @@
-# Culture Stack — Legal
+# Culture Stack — Legal and support
 
-Privacy Policy and Terms of Use for the Culture Stack iOS/macOS app.
+Persue Apps LLC · iOS, macOS and Android · ncorse@icloud.com
 
-Published at https://ncorse-create.github.io/culturestack-legal/
-
-- [Privacy Policy](https://ncorse-create.github.io/culturestack-legal/privacy)
-- [Terms of Use](https://ncorse-create.github.io/culturestack-legal/terms)
-
-Persue Apps LLC — ncorse@icloud.com
+- [Privacy Policy](https://ncorse-create.github.io/culturestack-legal/privacy.html)
+- [Terms of Use](https://ncorse-create.github.io/culturestack-legal/terms.html)
+- [Support](https://ncorse-create.github.io/culturestack-legal/support.html)
+- [Delete account](https://ncorse-create.github.io/culturestack-legal/delete-account.html)
